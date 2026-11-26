@@ -1,0 +1,43 @@
+MOVIX — VERSION 2.4.1 (ÉDITION FIREFOX — FÊTES DE FIN D'ANNÉE)
+
+Ce dossier contient la version spécialement adaptée pour Mozilla Firefox (Manifest V3 / Gecko) avec les icônes festives de fin d'année.
+
+Installation dans Firefox :
+1. Ouvrez Firefox et entrez l’adresse suivante dans la barre d’URL :
+   about:debugging#/runtime/this-firefox
+2. Cliquez sur le bouton « Charger un module temporaire… » (Load Temporary Add-on).
+3. Naviguez jusqu’à ce dossier :
+   C:\Users\Omega\.gemini\antigravity\scratch\movix-extension-firefox
+4. Sélectionnez le fichier « manifest.json » et validez.
+5. L’extension Movix apparaît maintenant dans votre barre d’outils Firefox avec ses nouvelles icônes de fête !
+
+Thème et visuel fêtes de fin d'année :
+- Basé directement sur le logo officiel Movix (movix.tokyo) :
+  • Lettrage officiel « MOVIX » crème rehaussé de neige fraîche sur les lettres.
+  • Mascotte popcorn souriante coiffée d'un bonnet de Père Noël en velours rouge.
+  • Pellicule de cinéma ornée de guirlandes lumineuses festives.
+  • Paquet cadeau de Noël avec ruban doré et branches de houx aux baies rouges.
+  • Fond circulaire bordeaux à anneaux concentriques parsemé de fins flocons de neige.
+- Formats d'icônes optimisés avec transparence anti-crénelée : 16x16, 48x48, 128x128 et version maître.
+
+Option : Mise à jour de l'icône depuis votre propre dépôt :
+- Section dédiée dans le popup : « 🎨 Personnaliser l’icône (Mon dépôt / URL) ».
+- Vous pouvez entrer l’URL directe d’une image hébergée sur votre dépôt GitHub (via le lien Raw, ex: https://raw.githubusercontent.com/.../mon-icone.png), GitLab ou un serveur.
+- Télécharge et convertit automatiquement l'image aux dimensions optimales (16x16, 48x48, 128x128).
+- Met à jour l'icône de la barre d'outils et le logo dans le popup.
+- Option de synchronisation automatique : si activée, l'icône se met à jour automatiquement en arrière-plan à chaque nouveau commit / changement d'image sur votre dépôt.
+- Bouton de réinitialisation pour revenir à l'icône officielle en un clic.
+
+Adaptations apportées pour Firefox :
+- Support complet de Manifest V3 pour Gecko / Firefox (scripts d'arrière-plan adaptés).
+- Identifiant Gecko unique (« movix-officiel@extension »).
+- Utilisation de l'API standardisée (browser / chrome) pour la compatibilité native Firefox.
+- Remplacement du raccourci Chrome Settings par le guidage et la copie automatique du réglage Firefox (about:preferences#privacy -> DNS via HTTPS).
+
+Fonctionnement :
+- Récupère automatiquement le lien primaire officiel depuis https://movix.online/address.json.
+- Met en cache localement le lien et l’actualise toutes les 10 minutes en arrière-plan.
+- En cas de coupure ou d'indisponibilité, le dernier lien connu reste accessible.
+- Le survol de l'icône dans la barre d'outils affiche l'infobulle avec le lien et la date.
+- Le clic ouvre le menu popup permettant d'ouvrir le site, copier l'adresse, ou consulter les liens alternatifs / Matrix.
+- La section DNS Cloudflare vous aide à configurer DNS-over-HTTPS dans Firefox en cas de blocage par votre fournisseur d'accès à Internet.
